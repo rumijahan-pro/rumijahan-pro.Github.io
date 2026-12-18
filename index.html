@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rumaisa Easa K — Mathematics graduate, Computer Science postgraduate specializing in Artificial Intelligence, and aspiring Data Analyst.">
+  <title>Rumaisa Easa K | Data Analytics & AI Portfolio</title>
+  <style>
+    :root {
+      --bg: #081321;
+      --panel: #101f32;
+      --panel-2: #142740;
+      --text: #edf4ff;
+      --muted: #a9bad0;
+      --accent: #65c8f2;
+      --accent-2: #9ce5ff;
+      --line: rgba(173, 205, 235, .16);
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: radial-gradient(circle at 85% 5%, #173452 0, transparent 30%), var(--bg);
+      color: var(--text); font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--accent-2); text-decoration: none; }
+    a:hover { color: white; }
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10; backdrop-filter: blur(14px);
+      background: rgba(8,19,33,.82); border-bottom: 1px solid var(--line);
+    }
+    nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: .02em; color: var(--text); }
+    .brand span { color: var(--accent); }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 20px; font-size: .9rem; }
+    .navlinks a { color: var(--muted); }
+    .navlinks a:hover { color: var(--accent-2); }
+    .hero { padding: 100px 0 82px; display: grid; grid-template-columns: 1.5fr .8fr; align-items: center; gap: 55px; }
+    .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: .13em; text-transform: uppercase; font-size: .78rem; }
+    h1 { font-size: clamp(2.7rem, 6vw, 5rem); line-height: 1.06; margin: 14px 0 18px; letter-spacing: -.045em; }
+    h1 span { color: var(--accent); }
+    .hero p { color: var(--muted); font-size: 1.12rem; max-width: 650px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 11px 18px; border-radius: 10px; border: 1px solid var(--accent); font-weight: 700; }
+    .btn.primary { background: var(--accent); color: #071421; }
+    .btn.secondary { color: var(--accent-2); background: transparent; }
+    .profile-mark {
+      aspect-ratio: 1; border-radius: 28px; display: grid; place-items: center; position: relative;
+      background: linear-gradient(145deg, #1c3d5b, #102138 65%); border: 1px solid rgba(125,205,245,.3);
+      box-shadow: 0 24px 80px rgba(0,0,0,.25); max-width: 310px; width: 100%; margin: auto;
+    }
+    .profile-mark::before { content: ""; position: absolute; inset: 17px; border: 1px solid rgba(156,229,255,.22); border-radius: 22px; }
+    .initials { font-size: 5rem; font-weight: 850; letter-spacing: -.08em; color: var(--accent-2); }
+    .orbit { position: absolute; width: 13px; height: 13px; border-radius: 50%; background: var(--accent); top: 30px; right: 40px; box-shadow: 0 0 22px var(--accent); }
+    section { padding: 66px 0; border-top: 1px solid var(--line); }
+    .section-head { margin-bottom: 28px; }
+    h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin: 5px 0 8px; letter-spacing: -.03em; }
+    .sub { color: var(--muted); margin: 0; max-width: 720px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+    .card { padding: 23px; border: 1px solid var(--line); border-radius: 16px; background: linear-gradient(145deg, rgba(20,39,64,.92), rgba(13,29,47,.92)); }
+    .card h3 { margin: 0 0 7px; font-size: 1.12rem; }
+    .card p { color: var(--muted); margin: 7px 0 0; }
+    .meta { color: var(--accent-2); font-size: .9rem; font-weight: 650; }
+    .taglist { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 17px; }
+    .tag { padding: 6px 11px; border-radius: 999px; border: 1px solid rgba(101,200,242,.25); background: rgba(101,200,242,.08); color: #c9edff; font-size: .86rem; }
+    .timeline { display: grid; gap: 16px; }
+    .timeline .card { border-left: 3px solid var(--accent); }
+    .certs { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+    .cert { padding: 16px 18px; border-radius: 12px; background: rgba(20,39,64,.72); border: 1px solid var(--line); }
+    .cert strong { display: block; }
+    .cert small { color: var(--muted); }
+    .project-placeholder { text-align: center; padding: 38px 24px; border: 1px dashed rgba(156,229,255,.35); border-radius: 16px; background: rgba(20,39,64,.45); }
+    .project-placeholder .symbol { font-size: 2rem; color: var(--accent); }
+    .contact { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); padding: 25px 0; font-size: .9rem; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding: 72px 0 58px; gap: 35px; }
+      .profile-mark { max-width: 190px; }
+      .initials { font-size: 3.5rem; }
+      .navlinks { gap: 10px 14px; font-size: .82rem; }
+      .grid, .certs { grid-template-columns: 1fr; }
+      nav { align-items: flex-start; padding: 14px 0; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">RUM<span>AISA</span></a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a>
+      <a href="#skills">Skills</a><a href="#certifications">Certificates</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Data Analytics · Artificial Intelligence</div>
+      <h1>Hello, I'm<br><span>Rumaisa Easa K.</span></h1>
+      <p>Mathematics graduate and Computer Science postgraduate specializing in Artificial Intelligence. I’m passionate about data analytics, discovering insights, and using technology to solve meaningful problems.</p>
+      <div class="actions">
+        <a class="btn primary" href="#about">Get to know me</a>
+        <a class="btn secondary" href="https://www.linkedin.com/in/rumaisa-easa-k-51411138b/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+      </div>
+    </div>
+    <div class="profile-mark" aria-label="Rumaisa Easa initials"><span class="initials">RE</span><span class="orbit"></span></div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">A little about me</div><h2>Curious mind. Analytical approach.</h2></div>
+      <div class="grid">
+        <div class="card">
+          <h3>Who I am</h3>
+          <p>I’m Rumaisa, a postgraduate in Computer Science with a specialization in Artificial Intelligence, and a graduate in Mathematics from Kannur University. I have a strong interest in data analytics and enjoy exploring how data can be transformed into useful insights.</p>
+        </div>
+        <div class="card">
+          <h3>How I learn and work</h3>
+          <p>I consider myself a quick learner with a curious and adaptable mindset. I enjoy exploring a wide range of topics, learning new tools, and building my knowledge through courses, training, and practical experience. My mathematics background also helps me approach challenges logically and analytically.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Academic background</div><h2>Education</h2></div>
+      <div class="grid">
+        <article class="card"><div class="meta">2021</div><h3>Bachelor of Science (BSc) in Mathematics</h3><p>Kannur University</p></article>
+        <article class="card"><div class="meta">2023</div><h3>Master of Science (MSc) in Computer Science</h3><p>Specialization: Artificial Intelligence</p><p>Kannur University</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Learning through practice</div><h2>Experience & Training</h2><p class="sub">Internship and industry-oriented training experience in analytics, programming, and AI.</p></div>
+      <div class="timeline">
+        <article class="card">
+          <div class="meta">December 2026 – Present · Kochi, Kerala · On-site</div>
+          <h3>Data Analytics & Generative AI Trainee — SMEC Technologies</h3>
+          <p>Participating in an industry-oriented training and internship program focused on Data Analytics, Generative AI, and Machine Learning.</p>
+          <p>Technical exposure includes Python programming, data manipulation, prompt engineering, data cleaning, preprocessing, exploratory data analysis, SQL, MySQL, MongoDB, ETL workflows, machine learning concepts, and data visualization using Power BI, Tableau, Excel, Matplotlib, and Seaborn.</p>
+          <p>Current focus: strengthening Python programming, logical problem-solving, and foundations for AI-driven data analytics.</p>
+        </article>
+        <article class="card">
+          <div class="meta">December 2025 – January 2026 · Remote</div>
+          <h3>Data Analyst Intern — NoviTech R&D Pvt Ltd</h3>
+          <p>Completed an AI and Data Analytics training program covering Excel, Statistics, Tableau, Power BI, Python, SQL, MySQL, MongoDB, Machine Learning, Deep Learning, and NLP.</p>
+          <p>Gained practical exposure to data cleaning and analysis, visualization, dashboards, automation, statistical analysis, database management, model evaluation and deployment, CNN-based image classification, and NLP. Worked with Python libraries including Pandas, NumPy, Matplotlib, and Seaborn, along with Kaggle datasets and notebooks.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Tools & knowledge</div><h2>Technical Skills</h2><p class="sub">A growing toolkit developed through academic learning, training, and hands-on practice.</p></div>
+      <div class="grid">
+        <div class="card"><h3>Programming & Analysis</h3><div class="taglist"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Statistics</span><span class="tag">Excel</span><span class="tag">SQL</span></div></div>
+        <div class="card"><h3>Databases & Data Workflows</h3><div class="taglist"><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">ETL</span><span class="tag">Data Cleaning</span><span class="tag">EDA</span></div></div>
+        <div class="card"><h3>Visualization & BI</h3><div class="taglist"><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">Dashboards</span></div></div>
+        <div class="card"><h3>AI & Machine Learning</h3><div class="taglist"><span class="tag">Generative AI</span><span class="tag">Prompt Engineering</span><span class="tag">Machine Learning</span><span class="tag">Deep Learning</span><span class="tag">NLP</span><span class="tag">Regression</span><span class="tag">Classification</span><span class="tag">Clustering</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Continuous learning</div><h2>Certifications & Achievements</h2></div>
+      <div class="certs">
+        <div class="cert"><strong>Preparing Data for Analysis with Microsoft Excel</strong><small>United Latino Students Association · November 2025</small></div>
+        <div class="cert"><strong>Foundations: Data, Data, Everywhere</strong><small>United Latino Students Association · August 2023</small></div>
+        <div class="cert"><strong>Ask Questions to Make Data-Driven Decisions</strong><small>United Latino Students Association · September 2023</small></div>
+        <div class="cert"><strong>Prepare Data for Exploration</strong><small>United Latino Students Association · January 2024</small></div>
+        <div class="cert"><strong>Process Data from Dirty to Clean</strong><small>United Latino Students Association · October 2025</small></div>
+        <div class="cert"><strong>AWS Cloud Practitioner Essentials</strong><small>AWS Training & Certification · Completed June 7, 2026</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Putting knowledge into practice</div><h2>Projects</h2></div>
+      <div class="project-placeholder">
+        <div class="symbol">✦</div>
+        <h3>Projects are in progress</h3>
+        <p class="sub" style="margin:0 auto">I’m currently working on practical projects in data analytics and AI. This section will be updated as I complete projects and publish the code, analysis, and insights.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Let's connect</div><h2>Contact</h2><p class="sub">I’m always happy to connect, learn, and explore opportunities in data analytics and technology.</p></div>
+      <div class="contact">
+        <a class="btn primary" href="https://www.linkedin.com/in/rumaisa-easa-k-51411138b/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn secondary" href="https://github.com/" target="_blank" rel="noopener">Find me on GitHub ↗</a>
+      </div>
+      <p class="sub" style="margin-top:18px">GitHub profile and email details can be added here once you share them.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Rumaisa Easa K · Personal Portfolio</div></footer>
+</body>
+</html>
