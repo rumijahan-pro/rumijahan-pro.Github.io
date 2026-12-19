@@ -120,6 +120,15 @@
       .actions .btn { width: 100%; }
       h1 { font-size: 2.15rem; }
     }
+    .profile-photo {
+    position: absolute;
+    inset: 12px;
+    width: calc(100% - 24px);
+    height: calc(100% - 24px);
+    object-fit: cover;
+    border-radius: 20px;
+    z-index: 1;
+}
   </style>
 </head>
 <body>
@@ -144,7 +153,8 @@
         <a class="btn secondary" href="https://www.linkedin.com/in/rumaisa-easa-k-51411138b/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
       </div>
     </div>
-    <div class="profile-mark" aria-label="Rumaisa Easa initials"><span class="initials">RE</span><span class="orbit"></span></div>
+    <div class="profile-mark" aria-label="Rumaisa Easa portrait"> <img src="rumaisa.jpg" alt="Rumaisa Easa" class="profile-photo"><span class="orbit"></span>
+</div>
   </div>
 
   <section id="about">
